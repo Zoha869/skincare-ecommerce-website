@@ -1,0 +1,37 @@
+:root {
+--bg-light: #F8F7F2; /* Soft ivory background */
+--text-dark: #232326; /* Deep graphite / main text */
+--accent-tan: #906D4F; /* Warm tan for accents/buttons */
+--accent-camel: #CDA580; /* Soft camel for secondary highlights */
+--accent-warm: #EEDBC3; /* Light warm highlights */
+--border-light: #DDD8CE; /* Subtle border */
+--white: #ffffff;
+}
+
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: 'Segoe UI', sans-serif;
+color: var(--text-dark);
+}
+
+
+body {
+background: var(--bg-light);
+}
+
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+
+button {
+cursor: pointer;
+border: none;
+border-radius: 6px;
+font-weight: 600;
+}

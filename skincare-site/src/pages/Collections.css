@@ -1,0 +1,89 @@
+.collections {
+  padding: 60px 40px;
+  background: var(--bg-light, #fafafa);
+}
+
+/* Each category section */
+.collections section {
+  margin-bottom: 100px;
+  scroll-margin-top: 100px; /* important for navbar offset */
+}
+
+/* Section headings */
+.collections h2 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+  color: var(--text-dark, #111);
+  letter-spacing: 0.5px;
+}
+
+/* Product grid inside collections */
+.collections .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 28px;
+}
+
+/* Product card */
+.collections .product-card {
+  background: var(--white, #fff);
+  border: 1px solid var(--border-light, #e6e6e6);
+  padding: 22px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collections .product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Image placeholder */
+.collections .img-placeholder {
+  height: 220px;
+  background: var(--accent-warm, #f3e8dc);
+  margin-bottom: 14px;
+}
+
+/* Product title */
+.collections .product-card h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* Price */
+.collections .price {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Button */
+.collections button {
+  padding: 10px 18px;
+  border: none;
+  background: var(--text-dark, #111);
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 0.6px;
+  transition: all 0.3s ease;
+}
+
+.collections button:hover {
+  background: #000;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .collections {
+    padding: 40px 20px;
+  }
+
+  .collections h2 {
+    font-size: 24px;
+  }
+}

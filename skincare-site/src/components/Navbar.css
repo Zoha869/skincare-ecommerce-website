@@ -1,0 +1,133 @@
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+  background-color: #fdecef;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  z-index: 100;
+}
+
+/* LOGO */
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 600;
+  color: #111;
+}
+
+/* CENTER MENU */
+.nav-center {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-center a {
+  text-decoration: none;
+  color: #222;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-center a:hover {
+  color: #f8a71c;
+}
+
+/* RIGHT ICONS */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  font-size: 18px;
+}
+
+/* CART ICON */
+.cart-icon {
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background: #111;
+  color: #fff;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-weight: 600;
+}
+
+/* USER ICON */
+.user-icon {
+  position: relative;
+  cursor: pointer;
+  font-size: 22px;
+  margin-left: 20px;
+  z-index: 10;
+}
+
+/* USER DROPDOWN */
+.user-dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  min-width: 150px;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+/* Show dropdown when open */
+.user-icon.open .user-dropdown {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Arrow pointing to user icon */
+.user-dropdown::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  right: 12px;
+  border-width: 0 8px 8px 8px;
+  border-style: solid;
+  border-color: transparent transparent #fff transparent;
+}
+
+/* Dropdown buttons */
+.dropdown-btn {
+  padding: 10px 20px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.dropdown-btn:last-child {
+  border-bottom: none;
+}
+
+.dropdown-btn:hover {
+  background: #f5f5f5;
+  color: #f8a71c;
+}
