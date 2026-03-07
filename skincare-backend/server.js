@@ -17,6 +17,18 @@ app.use(express.json());
 // Serve images
 app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
+// Seed route
+app.get("/api/seed", async (req, res) => {
+  try {
+    const products = require("./seedProducts");
+    await Product.deleteMany();
+    await Product.insertMany(products);
+    res.send("Database seeded successfully");
+  } catch (err) {
+    res.status(500).send(err.message);
+  }
+});
+
 // Routes
 app.use("/api/products", productRoutes);
 app.use("/api/orders", orderRoutes);

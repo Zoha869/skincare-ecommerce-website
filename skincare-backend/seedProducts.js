@@ -1,16 +1,3 @@
-const mongoose = require("mongoose");
-const dotenv = require("dotenv");
-const Product = require("./models/Product");
-
-dotenv.config();
-
-mongoose.connect(process.env.MONGO_URI)
-  .then(() => console.log("MongoDB Connected"))
-  .catch((err) => {
-    console.error("Connection Error:", err);
-    process.exit(1);
-  });
-
 const products = [
 
   // ---------------- SKINCARE ----------------
@@ -61,16 +48,4 @@ const products = [
 
 ];
 
-const seedData = async () => {
-  try {
-    await Product.deleteMany();
-    await Product.insertMany(products);
-    console.log("✅ All Products Inserted Successfully!");
-    process.exit();
-  } catch (error) {
-    console.error("❌ Error inserting products:", error);
-    process.exit(1);
-  }
-};
-
-seedData();
+module.exports = products;
