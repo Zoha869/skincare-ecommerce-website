@@ -8,7 +8,7 @@ export default function Collections() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/products")
+      .get("https://skincare-website-backend-production.up.railway.app/api/products")
       .then((res) => setProducts(res.data))
       .catch((err) => console.log(err));
   }, []);
@@ -35,7 +35,7 @@ export default function Collections() {
                   className="product-card"
                 >
                   <img
-                    src={`http://localhost:5000/uploads/${product.image}`}
+                    src={`https://skincare-website-backend-production.up.railway.app/uploads/${product.image}`}
                     alt={product.name}
                   />
                   <h3>{product.name}</h3>

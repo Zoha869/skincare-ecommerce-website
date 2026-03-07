@@ -8,7 +8,7 @@ export default function ProductsPage() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/products")
+      .get("https://skincare-website-backend-production.up.railway.app/api/products")
       .then((res) => setProducts(res.data))
       .catch((err) => console.log(err));
   }, []);
@@ -19,7 +19,7 @@ export default function ProductsPage() {
       <div className="product-grid">
         {products.map((product) => (
           <Link key={product._id} to={`/product/${product._id}`} className="product-card">
-            <img src={`http://localhost:5000/uploads/${product.image}`} alt={product.name} />
+            <img src={`https://skincare-website-backend-production.up.railway.app/uploads/${product.image}`} alt={product.name} />
             <h3>{product.name}</h3>
             <p>Rs. {product.price}</p>
           </Link>

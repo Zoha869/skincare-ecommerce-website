@@ -30,13 +30,13 @@ export default function Checkout() {
         // Add full URL for image
         image: item.image.startsWith("http")
           ? item.image
-          : `http://localhost:5000/uploads/${item.image}`
+          : `https://skincare-website-backend-production.up.railway.app/uploads/${item.image}`
       })),
       totalAmount: totalPrice
     };
 
     try {
-      const res = await fetch("http://localhost:5000/api/orders", {
+      const res = await fetch("https://skincare-website-backend-production.up.railway.app/api/orders", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(orderData)
@@ -111,7 +111,7 @@ export default function Checkout() {
               <img
                 src={item.image.startsWith("http")
                   ? item.image
-                  : `http://localhost:5000/uploads/${item.image}`}
+                  : `https://skincare-website-backend-production.up.railway.app/uploads/${item.image}`}
                 alt={item.name}
                 style={{ width: "50px", height: "50px", objectFit: "cover", marginRight: "10px" }}
               />

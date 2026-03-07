@@ -18,7 +18,7 @@ export default function OrderSuccess() {
 
     const fetchOrder = async () => {
       try {
-        const res = await fetch(`http://localhost:5000/api/orders/${orderId}`);
+        const res = await fetch(`https://skincare-website-backend-production.up.railway.app/api/orders/${orderId}`);
         if (!res.ok) throw new Error(`Order not found (ID: ${orderId})`);
         const data = await res.json();
         setOrder(data.order || data);

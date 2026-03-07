@@ -16,7 +16,7 @@ export default function ProductDetail() {
   useEffect(() => {
     // Fetch single product by ID from backend
     axios
-      .get(`http://localhost:5000/api/products`)
+      .get(`https://skincare-website-backend-production.up.railway.app/api/products`)
       .then((res) => {
         const found = res.data.find((p) => p._id === id);
         setProduct(found);
@@ -67,7 +67,7 @@ export default function ProductDetail() {
       <div className="product-detail-container">
         <div className="product-image">
           <img
-            src={`http://localhost:5000/uploads/${product.image}`}
+            src={`https://skincare-website-backend-production.up.railway.app/uploads/${product.image}`}
             alt={product.name}
           />
         </div>

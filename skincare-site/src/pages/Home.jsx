@@ -10,7 +10,7 @@ export default function Home() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/products")
+      .get("https://skincare-website-backend-production.up.railway.app/api/products")
       .then((res) => setBestSellers(res.data.slice(0, 4))) // first 4 as best sellers
       .catch((err) => console.log(err));
   }, []);
@@ -60,7 +60,7 @@ export default function Home() {
               className="product-card"
             >
               <img
-                src={`http://localhost:5000/uploads/${product.image}`}
+                src={`https://skincare-website-backend-production.up.railway.app/uploads/${product.image}`}
                 alt={product.name}
               />
               <h3>{product.name}</h3>
