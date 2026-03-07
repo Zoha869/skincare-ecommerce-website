@@ -1,0 +1,75 @@
+.order-success {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.order-success h1 {
+  text-align: center;
+  color: #2d7a2d;
+  margin-bottom: 10px;
+}
+
+.order-id {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  color: #555;
+}
+
+.receipt {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.billing-details p {
+  margin: 5px 0;
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.order-item-card {
+  display: flex;
+  gap: 20px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  align-items: center;
+}
+
+.order-item-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.order-item-info h3 {
+  margin: 0 0 5px 0;
+}
+
+.order-item-info p {
+  margin: 3px 0;
+  color: #333;
+}
+
+.receipt-total {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.status {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2d7a2d;
+}

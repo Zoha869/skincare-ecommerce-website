@@ -1,0 +1,36 @@
+const products = [
+  {
+    id: 1,
+    name: "Vitamin C Serum",
+    price: 2200,
+    category: "skincare",
+    image: "/products/vitc.jpg",
+    description: "Brightens skin, reduces dark spots, and boosts glow."
+  },
+  {
+    id: 2,
+    name: "Hydrating Cleanser",
+    price: 1850,
+    category: "skincare",
+    image: "/products/cleanser.jpg",
+    description: "Gentle daily cleanser for all skin types."
+  },
+  {
+    id: 3,
+    name: "Matte Foundation",
+    price: 3200,
+    category: "makeup",
+    image: "/products/foundation.jpg",
+    description: "Full coverage foundation with a natural matte finish."
+  },
+  {
+    id: 4,
+    name: "Beard Growth Oil",
+    price: 1700,
+    category: "mens",
+    image: "/products/beard.jpg",
+    description: "Strengthens beard hair and promotes healthy growth."
+  }
+];
+
+export default products;
