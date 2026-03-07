@@ -7,6 +7,7 @@ require("dotenv").config(); // ✅ Load environment variables
 const productRoutes = require("./routes/productRoutes");
 const orderRoutes = require("./routes/orderRoutes");
 const authRoutes = require("./routes/authRoutes");
+const Product = require("./models/Product");
 
 const app = express();
 
